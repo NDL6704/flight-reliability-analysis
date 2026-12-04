@@ -1,0 +1,48 @@
+# Local environments, tools and editor settings
+/.venv/
+/.runtime/
+/.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+
+# Keep all data on this machine
+/data/
+/database/
+/models/
+*.duckdb
+*.duckdb.wal
+
+# Personal notes, learning drafts and historical exploratory outputs
+/_brief/
+/master_plan.md
+/analyses/
+/docs/*
+!/docs/metrics.md
+!/docs/data_setup.md
+!/docs/schema/
+
+# Complete Power BI source project; preview HTML stays local
+/dashboard/*
+!/dashboard/Flight_Reliability_final.pbip
+!/dashboard/Flight_Reliability_final.Report/
+!/dashboard/Flight_Reliability_final.SemanticModel/
+!/dashboard/screenshots/
+**/.pbi/
+*.pbix
+*.pbit
+
+# Generated output and local connection profiles
+**/target/
+**/dbt_packages/
+**/logs/
+profiles.yml
+*.log
+*.tmp
+*.partial
+~$*
+Thumbs.db
+.DS_Store

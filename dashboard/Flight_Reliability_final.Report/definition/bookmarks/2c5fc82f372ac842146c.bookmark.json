@@ -1,0 +1,5199 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "HTML 04 Reset",
+  "name": "2c5fc82f372ac842146c",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "d40b9aa1ceb3314ff110",
+      "d7848ee228d0b51b2746",
+      "7bf9006fb6830c853e40",
+      "f9855a593e8e0416f123",
+      "8cf1ba5088834e575de7"
+    ],
+    "suppressActiveSection": true,
+    "suppressDisplay": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "bbf72ebacd785e693986",
+    "sections": {
+      "bbf72ebacd785e693986": {
+        "visualContainers": {
+          "d40b9aa1ceb3314ff110": {
+            "singleVisual": {
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Between'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "header": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "text": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Date range'"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#D4E0EF'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9D"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "items": [
+                    {
+                      "properties": {
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#405977'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "background": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#FFFFFF'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9D"
+                            }
+                          }
+                        },
+                        "padding": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "properties": {
+                        "singleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "strictSingleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "selectAllCheckboxEnabled": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "date": [
+                    {
+                      "properties": {
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "textSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#405977'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "background": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#FFFFFF'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "hideDatePickerButton": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "calendarButton": [
+                    {
+                      "properties": {
+                        "iconColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#52677F'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "iconTransparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "backgroundShow": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "backgroundColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#FFFFFF'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "backgroundTransparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "strokeShow": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "slider": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "general": [
+                    {
+                      "properties": {
+                        "formatString": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'dd/MM/yyyy'"
+                            }
+                          }
+                        },
+                        "responsive": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "d7848ee228d0b51b2746": {
+            "singleVisual": {
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "header": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "text": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Airline'"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#D4E0EF'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9D"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "items": [
+                    {
+                      "properties": {
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#405977'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "background": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#FFFFFF'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9D"
+                            }
+                          }
+                        },
+                        "padding": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "properties": {
+                        "singleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "strictSingleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "selectAllCheckboxEnabled": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "7bf9006fb6830c853e40": {
+            "singleVisual": {
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "header": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "text": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Origin'"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#D4E0EF'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9D"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "items": [
+                    {
+                      "properties": {
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#405977'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "background": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#FFFFFF'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9D"
+                            }
+                          }
+                        },
+                        "padding": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "properties": {
+                        "singleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "strictSingleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "selectAllCheckboxEnabled": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "f9855a593e8e0416f123": {
+            "singleVisual": {
+              "objects": {
+                "merge": {
+                  "general": [
+                    {
+                      "properties": {
+                        "filter": {
+                          "filter": {
+                            "Version": 2,
+                            "From": [
+                              {
+                                "Name": "s",
+                                "Entity": "Time Grain",
+                                "Type": 0
+                              }
+                            ],
+                            "Where": [
+                              {
+                                "Condition": {
+                                  "In": {
+                                    "Expressions": [
+                                      {
+                                        "Column": {
+                                          "Expression": {
+                                            "SourceRef": {
+                                              "Source": "s"
+                                            }
+                                          },
+                                          "Property": "Time Grain"
+                                        }
+                                      }
+                                    ],
+                                    "Values": [
+                                      [
+                                        {
+                                          "Literal": {
+                                            "Value": "'Week'"
+                                          }
+                                        }
+                                      ]
+                                    ]
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "properties": {
+                        "singleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "strictSingleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "selectAllCheckboxEnabled": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "actionState": [
+                    {
+                      "properties": {
+                        "isCalloutValuesAdvanced": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "isSelectionIconAdvanced": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "IsButtonsAdvanced": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "layout": [
+                    {
+                      "properties": {
+                        "orientation": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rowCount": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "1D"
+                            }
+                          }
+                        },
+                        "columnCount": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "3D"
+                            }
+                          }
+                        },
+                        "maxTiles": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "3D"
+                            }
+                          }
+                        },
+                        "cellPadding": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "showFixedSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fixedHeight": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "28D"
+                            }
+                          }
+                        },
+                        "fixedWidth": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        },
+                        "leftOuterMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "rightOuterMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "topOuterMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomOuterMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "value": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "label": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "selectionIcon": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#60738B'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#60738B'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#60738B'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#60738B'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#2563EB'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#2563EB'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "fillCustom": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "outline": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "background": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "padding": [
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "8cf1ba5088834e575de7": {
+            "singleVisual": {
+              "objects": {
+                "merge": {
+                  "general": [
+                    {
+                      "properties": {
+                        "filter": {
+                          "filter": {
+                            "Version": 2,
+                            "From": [
+                              {
+                                "Name": "s",
+                                "Entity": "Disruption Type",
+                                "Type": 0
+                              }
+                            ],
+                            "Where": [
+                              {
+                                "Condition": {
+                                  "In": {
+                                    "Expressions": [
+                                      {
+                                        "Column": {
+                                          "Expression": {
+                                            "SourceRef": {
+                                              "Source": "s"
+                                            }
+                                          },
+                                          "Property": "Type"
+                                        }
+                                      }
+                                    ],
+                                    "Values": [
+                                      [
+                                        {
+                                          "Literal": {
+                                            "Value": "'Cancellation'"
+                                          }
+                                        }
+                                      ]
+                                    ]
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "selection": [
+                    {
+                      "properties": {
+                        "singleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "strictSingleSelect": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "selectAllCheckboxEnabled": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "actionState": [
+                    {
+                      "properties": {
+                        "isCalloutValuesAdvanced": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "isSelectionIconAdvanced": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "IsButtonsAdvanced": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "layout": [
+                    {
+                      "properties": {
+                        "orientation": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rowCount": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "1D"
+                            }
+                          }
+                        },
+                        "columnCount": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "maxTiles": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "cellPadding": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "showFixedSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fixedHeight": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "28D"
+                            }
+                          }
+                        },
+                        "fixedWidth": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "174D"
+                            }
+                          }
+                        },
+                        "leftOuterMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "rightOuterMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "topOuterMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomOuterMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "value": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "label": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "fontFamily": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Segoe UI'"
+                            }
+                          }
+                        },
+                        "fontSize": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "9.75D"
+                            }
+                          }
+                        },
+                        "fontColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#172B45'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "textWrap": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "horizontalAlignment": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'left'"
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bold": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "selectionIcon": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#60738B'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#60738B'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#60738B'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#60738B'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#2563EB'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "showIconByState": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "true"
+                            }
+                          }
+                        },
+                        "position": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Left'"
+                            }
+                          }
+                        },
+                        "overlayToggle": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "size": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "14D"
+                            }
+                          }
+                        },
+                        "spacing": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "6D"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#2563EB'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "fillCustom": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "fillColor": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "outline": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "background": [
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "show": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "false"
+                            }
+                          }
+                        },
+                        "color": {
+                          "solid": {
+                            "color": {
+                              "expr": {
+                                "Literal": {
+                                  "Value": "'#E4EBF3'"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "transparency": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "100D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ],
+                  "padding": [
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "default"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:rest"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:hover"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "interaction:press"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected"
+                      }
+                    },
+                    {
+                      "properties": {
+                        "paddingSelection": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Custom'"
+                            }
+                          }
+                        },
+                        "leftMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "rightMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "2D"
+                            }
+                          }
+                        },
+                        "topMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        },
+                        "bottomMargin": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "0D"
+                            }
+                          }
+                        }
+                      },
+                      "selector": {
+                        "id": "selection:selected-interaction:rest"
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

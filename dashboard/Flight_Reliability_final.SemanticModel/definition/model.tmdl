@@ -1,0 +1,36 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-AU
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["fct_flight","dim_airline","dim_airport","dim_date","dim_route"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fct_flight
+ref table DateTableTemplate_68ffff9e-411e-48f2-8768-e1c167aa6a80
+ref table LocalDateTable_49979678-2af7-43da-96f4-20bcea49b2c7
+ref table dim_airline
+ref table LocalDateTable_30426159-406c-4096-874e-dedb5c31c2ab
+ref table LocalDateTable_79c516e1-9973-4466-8261-2853c26a7329
+ref table dim_airport
+ref table LocalDateTable_544a8398-3937-464b-b4a8-966311ed981d
+ref table LocalDateTable_ba442c70-6716-43ff-b65f-3d10f5aca1d2
+ref table dim_route
+ref table LocalDateTable_770de673-79d6-4937-9697-a900651d90b5
+ref table LocalDateTable_ff40e822-8c3f-43f1-955a-9e67c52361a0
+ref table dim_date
+ref table LocalDateTable_ef17d950-7d7c-472f-9291-b4e2af30d28a
+ref table LocalDateTable_e419f80d-25c0-4b10-835f-5e63ae8beb85
+ref table 'Time Grain'
+ref table 'Delay Bands'
+ref table 'Disruption Type'
+
+ref cultureInfo en-US
+

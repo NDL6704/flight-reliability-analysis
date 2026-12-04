@@ -1,0 +1,119 @@
+table dim_route
+	lineageTag: 2d756ebf-cf1c-4799-8bec-7c9366197b80
+
+	column route_key
+		dataType: string
+		lineageTag: ee36b7bc-3782-4f08-8c78-08361075db03
+		summarizeBy: none
+		sourceColumn: route_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column origin_airport_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 0327cfca-5ff5-420f-ae80-c66b8a5b89da
+		summarizeBy: sum
+		sourceColumn: origin_airport_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column origin_code
+		dataType: string
+		lineageTag: 9985c518-d46e-4b33-90dd-7fb75b8411e1
+		summarizeBy: none
+		sourceColumn: origin_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column dest_airport_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 62d0db43-1421-4ff9-92a0-173dccad0f14
+		summarizeBy: sum
+		sourceColumn: dest_airport_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column dest_code
+		dataType: string
+		lineageTag: 6594c04e-fb88-40da-8cb0-c2e21843dd5b
+		summarizeBy: none
+		sourceColumn: dest_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column observed_flight_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 5c12aab7-1b1b-4a45-97ae-9e8abb4a1401
+		summarizeBy: sum
+		sourceColumn: observed_flight_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column origin_code_variants
+		dataType: int64
+		formatString: 0
+		lineageTag: db4e56b3-5824-4b99-9e25-8864387e74cb
+		summarizeBy: sum
+		sourceColumn: origin_code_variants
+
+		annotation SummarizationSetBy = Automatic
+
+	column dest_code_variants
+		dataType: int64
+		formatString: 0
+		lineageTag: e54c2bab-a77e-4bff-ba30-37b61ff06e8a
+		summarizeBy: sum
+		sourceColumn: dest_code_variants
+
+		annotation SummarizationSetBy = Automatic
+
+	column first_observed_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e42a9913-09d9-4ac4-9acb-f2ae05505d92
+		summarizeBy: none
+		sourceColumn: first_observed_date
+
+		variation Variation
+			isDefault
+			relationship: e1da3866-2c76-4833-9d83-edc976d5dd3d
+			defaultHierarchy: LocalDateTable_770de673-79d6-4937-9697-a900651d90b5.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column last_observed_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 575c2aa2-eb77-49de-8aa3-cdbc74a42a93
+		summarizeBy: none
+		sourceColumn: last_observed_date
+
+		variation Variation
+			isDefault
+			relationship: 1c7db619-5c08-44b6-9ca1-f82a071e2abc
+			defaultHierarchy: LocalDateTable_ff40e822-8c3f-43f1-955a-9e67c52361a0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Route Label' = dim_route[origin_code] & " → " & dim_route[dest_code]
+		dataType: string
+		lineageTag: 8caec0a9-5cf9-4497-a0b8-e03d6d3ea2c3
+		summarizeBy: none
+
+	partition dim_route = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents("D:\Interview-Practive\Flight\data\powerbi\2025\dim_route.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

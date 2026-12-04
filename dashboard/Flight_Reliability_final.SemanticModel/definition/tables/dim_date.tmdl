@@ -1,0 +1,162 @@
+table dim_date
+	lineageTag: 6c5d9e5e-8503-4ef6-9b20-0820a682270c
+
+	column date_key
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 9c0172e8-a0fd-40aa-917e-9a3f42b4161c
+		summarizeBy: none
+		sourceColumn: date_key
+
+		variation Variation
+			isDefault
+			relationship: 673af375-8e8d-46a5-9e29-663c17d7c1a8
+			defaultHierarchy: LocalDateTable_ef17d950-7d7c-472f-9291-b4e2af30d28a.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column calendar_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 436bfb60-6492-4b99-b228-9cbab1a9b772
+		summarizeBy: sum
+		sourceColumn: calendar_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column calendar_quarter
+		dataType: int64
+		formatString: 0
+		lineageTag: 73859eb5-aacd-4351-8297-5fed1e9fd7ce
+		summarizeBy: sum
+		sourceColumn: calendar_quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column calendar_month
+		dataType: int64
+		formatString: 0
+		lineageTag: 06d90236-5afd-4070-828b-9162a5879b1f
+		summarizeBy: sum
+		sourceColumn: calendar_month
+
+		annotation SummarizationSetBy = Automatic
+
+	column calendar_day
+		dataType: int64
+		formatString: 0
+		lineageTag: ae97e352-2943-4a67-965c-3a8d421de8d8
+		summarizeBy: sum
+		sourceColumn: calendar_day
+
+		annotation SummarizationSetBy = Automatic
+
+	column day_of_week
+		dataType: int64
+		formatString: 0
+		lineageTag: 11890e55-74fa-46c0-90df-bea4a0243bd3
+		summarizeBy: sum
+		sourceColumn: day_of_week
+
+		annotation SummarizationSetBy = Automatic
+
+	column day_name
+		dataType: string
+		lineageTag: 63b4c8d8-b089-444f-aad1-115c909a6ab0
+		summarizeBy: none
+		sourceColumn: day_name
+		sortByColumn: 'Weekday Order'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column iso_week
+		dataType: int64
+		formatString: 0
+		lineageTag: 5814262d-aa92-4802-8ebb-fce66701a98e
+		summarizeBy: sum
+		sourceColumn: iso_week
+
+		annotation SummarizationSetBy = Automatic
+
+	column iso_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a587b60-99a9-44fe-863c-9f294178975e
+		summarizeBy: sum
+		sourceColumn: iso_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column week_start_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 49213345-7f92-494c-83cb-7384fc4cc97a
+		summarizeBy: none
+		sourceColumn: week_start_date
+
+		variation Variation
+			isDefault
+			relationship: b5899e7a-c854-45e4-825e-de877ee5b0f0
+			defaultHierarchy: LocalDateTable_e419f80d-25c0-4b10-835f-5e63ae8beb85.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column is_weekend
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 6d5cb2ac-194a-45c0-a475-084b6991c0f7
+		summarizeBy: none
+		sourceColumn: is_weekend
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Weekday Order' =
+			
+			WEEKDAY ( 'dim_date'[date_key], 2 )
+		formatString: 0
+		lineageTag: 659d61a5-e823-44e0-8258-bf7b3977f9ef
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Name' =
+			
+			SWITCH (
+			    dim_date[calendar_month],
+			    1, "Jan",
+			    2, "Feb",
+			    3, "Mar",
+			    4, "Apr",
+			    5, "May",
+			    6, "Jun",
+			    7, "Jul",
+			    8, "Aug",
+			    9, "Sep",
+			    10, "Oct",
+			    11, "Nov",
+			    12, "Dec"
+			)
+		lineageTag: 8202cbb1-2cbb-49c5-a8a2-e55ab8af82a3
+		summarizeBy: none
+		sortByColumn: calendar_month
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents("D:\Interview-Practive\Flight\data\powerbi\2025\dim_date.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

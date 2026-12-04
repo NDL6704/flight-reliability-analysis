@@ -1,0 +1,44 @@
+table 'Time Grain'
+	lineageTag: 07e193fb-1a95-46b9-858f-d487469c1fc6
+
+	column 'Time Grain Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d43f1e4b-5638-47a7-9922-93dfa8213d3f
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+	column 'Time Grain Fields'
+		dataType: string
+		isHidden
+		lineageTag: d997c1cb-6d16-4251-87f5-db2f0847047a
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Time Grain Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+	column 'Time Grain'
+		dataType: string
+		lineageTag: dcaea50d-509c-44f9-bdd6-ba0c8de3aae8
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Time Grain Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Time Grain Fields'
+
+	partition 'Time Grain' = calculated
+		mode: import
+		source =
+				{
+				    ("Month", NAMEOF('dim_date'[Month Name]), 0),
+				    ("Week", NAMEOF('dim_date'[week_start_date]), 1),
+				    ("Day", NAMEOF('dim_date'[date_key]), 2)
+				}
+

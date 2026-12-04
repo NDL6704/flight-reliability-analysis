@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: main
+    tables:
+      - name: bts_all
+        identifier: bronze_bts_all
+        description: "Active BTS Parquet snapshot, January–December 2025 only"

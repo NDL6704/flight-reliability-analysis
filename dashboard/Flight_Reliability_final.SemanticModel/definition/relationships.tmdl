@@ -1,0 +1,61 @@
+relationship a79d9394-5333-49ff-9a9f-a22fa13a77ff
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fct_flight.flight_date_local
+	toColumn: LocalDateTable_49979678-2af7-43da-96f4-20bcea49b2c7.Date
+
+relationship e4ff2c24-9e68-4204-ac26-705f5f522e5d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_airline.first_observed_date
+	toColumn: LocalDateTable_30426159-406c-4096-874e-dedb5c31c2ab.Date
+
+relationship b3319fa0-ab53-484c-9aed-1fa291de03ba
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_airline.last_observed_date
+	toColumn: LocalDateTable_79c516e1-9973-4466-8261-2853c26a7329.Date
+
+relationship AutoDetected_981ccb7c-bebe-40de-b22b-655ff419f7bc
+	fromColumn: fct_flight.airline_key
+	toColumn: dim_airline.airline_key
+
+relationship e5b057cc-e915-4804-ba30-6ae76bbb2691
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_airport.first_observed_date
+	toColumn: LocalDateTable_544a8398-3937-464b-b4a8-966311ed981d.Date
+
+relationship 29fb4e7d-28e9-4bec-862a-12dd11e9a937
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_airport.last_observed_date
+	toColumn: LocalDateTable_ba442c70-6716-43ff-b65f-3d10f5aca1d2.Date
+
+relationship e1da3866-2c76-4833-9d83-edc976d5dd3d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_route.first_observed_date
+	toColumn: LocalDateTable_770de673-79d6-4937-9697-a900651d90b5.Date
+
+relationship 1c7db619-5c08-44b6-9ca1-f82a071e2abc
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_route.last_observed_date
+	toColumn: LocalDateTable_ff40e822-8c3f-43f1-955a-9e67c52361a0.Date
+
+relationship AutoDetected_f88a3a0d-7457-45d5-88a0-471ff5766765
+	fromColumn: fct_flight.route_key
+	toColumn: dim_route.route_key
+
+relationship 673af375-8e8d-46a5-9e29-663c17d7c1a8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_date.date_key
+	toColumn: LocalDateTable_ef17d950-7d7c-472f-9291-b4e2af30d28a.Date
+
+relationship b5899e7a-c854-45e4-825e-de877ee5b0f0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_date.week_start_date
+	toColumn: LocalDateTable_e419f80d-25c0-4b10-835f-5e63ae8beb85.Date
+
+relationship 662866df-d2fd-470e-8b35-64b7fa95006c
+	fromColumn: fct_flight.date_key
+	toColumn: dim_date.date_key
+
+relationship 99881eea-de23-4e5b-98cf-ba318b268baa
+	fromColumn: fct_flight.origin_airport_key
+	toColumn: dim_airport.airport_key
+

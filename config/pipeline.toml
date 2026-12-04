@@ -1,0 +1,39 @@
+# All paths are relative to the repository root, never to the current shell.
+# P1.06 supports staging/checkpoints and atomic catalog publication on the same disk.
+[snapshot]
+start_month = "2025-01"
+end_month = "2025-12"
+expected_months = 12
+trial_month = "2025-01"
+
+[paths]
+raw = "data/raw/bts"
+processed = "data/processed/bts"
+database = "data/warehouse/flight_dw.duckdb"
+temp = ".runtime/duckdb_tmp"
+reports = "docs/runs"
+schema = "docs/schema/bts_bronze_v1.json"
+staging = ".runtime/ingestion"
+
+[ingestion]
+chunk_rows = 25000
+max_chunk_utf8_bytes = 16777216
+max_csv_field_chars = 65536
+max_row_chars = 1048576
+max_parallel_months = 1
+preserve_raw = true
+
+[duckdb]
+memory_limit = "1GB"
+threads = 1
+max_temp_directory_size = "5GiB"
+
+# Initial conservative thresholds; benchmark and adjust at P1.08.
+# RSS includes memory outside DuckDB's buffer manager.
+# Staging worker checks these between records/batches, not as an OS hard cap.
+[resources]
+min_available_ram_before_run_gib = 3.0
+min_available_ram_during_run_gib = 1.5
+max_worker_rss_gib = 2.5
+min_free_disk_gib = 10.0
+sample_interval_seconds = 1.0

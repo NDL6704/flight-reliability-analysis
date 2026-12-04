@@ -1,0 +1,126 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 571.99661577586244,
+            "y": 485.0910526054966
+          },
+          "nodeIndex": "fct_flight",
+          "nodeLineageTag": "c2e60ee6-74dd-4aa8-843d-755790c07b1b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 284,
+            "y": 38
+          },
+          "nodeIndex": "dim_airline",
+          "nodeLineageTag": "d496412f-e87e-4d52-b2a5-99fe115a45fa",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 29.18550834373184,
+            "y": 589.15681807296664
+          },
+          "nodeIndex": "dim_airport",
+          "nodeLineageTag": "2b301ecd-f7d4-44c6-a4bf-c9c4151e2414",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 852,
+            "y": 0
+          },
+          "nodeIndex": "dim_route",
+          "nodeLineageTag": "2d756ebf-cf1c-4799-8bec-7c9366197b80",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1094.9173701376451,
+            "y": 586.21752611283137
+          },
+          "nodeIndex": "dim_date",
+          "nodeLineageTag": "6c5d9e5e-8503-4ef6-9b20-0820a682270c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1349.7318617939131,
+            "y": 379.10876305641568
+          },
+          "nodeIndex": "Delay Bands",
+          "nodeLineageTag": "819b1e75-cf6f-42f4-a381-f06d16c950d3",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1633.7318617939131,
+            "y": 343.10876305641568
+          },
+          "nodeIndex": "Disruption Type",
+          "nodeLineageTag": "0e1c3f95-54c0-4aaf-a18a-2ba28447c246",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1917.7318617939131,
+            "y": 367.10876305641568
+          },
+          "nodeIndex": "Time Grain",
+          "nodeLineageTag": "07e193fb-1a95-46b9-858f-d487469c1fc6",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 56.447393005377755,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

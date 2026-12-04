@@ -1,0 +1,618 @@
+table fct_flight
+	lineageTag: c2e60ee6-74dd-4aa8-843d-755790c07b1b
+
+	measure 'Scheduled Flights' =
+			
+			COUNTROWS ( 'fct_flight' )
+		formatString: 0
+		lineageTag: 08078664-40ab-44a8-86dc-c287f8de3603
+
+	measure 'Departure Eligible Flights' =
+			
+			CALCULATE (
+			    [Scheduled Flights],
+			    'fct_flight'[departure_kpi_eligible] = TRUE ()
+			)
+		formatString: 0
+		lineageTag: eae8492d-8fbc-435e-9cfc-5839d6e157cc
+
+	measure 'Arrival Eligible Flights' =
+			
+			CALCULATE (
+			    [Scheduled Flights],
+			    'fct_flight'[arrival_kpi_eligible] = TRUE ()
+			)
+		formatString: 0
+		lineageTag: 123df4e0-a28a-4a78-8c46-65c93c5108b8
+
+	measure 'Cancelled Flights' =
+			
+			CALCULATE (
+			    [Scheduled Flights],
+			    'fct_flight'[is_cancelled] = TRUE ()
+			)
+		formatString: 0
+		lineageTag: fd39d42d-7ffd-47a6-a493-ad24f2087711
+
+	measure 'Diverted Flights' =
+			
+			CALCULATE (
+			    [Scheduled Flights],
+			    'fct_flight'[is_diverted] = TRUE ()
+			)
+		formatString: 0
+		lineageTag: 6d594aac-046e-4184-a61c-d78cf18e3c01
+
+	measure 'Departure Delayed 15+' =
+			
+			CALCULATE (
+			    [Departure Eligible Flights],
+			    'fct_flight'[dep_delay_minutes_signed] >= 15
+			)
+		formatString: 0
+		lineageTag: b331092c-acb4-4c7b-bc90-b82e03d2bd80
+
+	measure 'Arrival Delayed 15+' =
+			
+			CALCULATE (
+			    [Arrival Eligible Flights],
+			    'fct_flight'[arr_delay_minutes_signed] >= 15
+			)
+		formatString: 0
+		lineageTag: c32586bb-ffbb-4106-a658-1ccaf713214c
+
+	measure 'Cancellation Rate' =
+			
+			DIVIDE ( [Cancelled Flights], [Scheduled Flights] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 9635f38f-432c-4f1b-8d2d-9c8585c61df4
+
+	measure 'Diversion Rate' =
+			
+			DIVIDE ( [Diverted Flights], [Scheduled Flights] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 690fa41b-4e21-47ca-b202-0fa0195047c7
+
+	measure 'Departure Delay Rate' =
+			
+			DIVIDE ( [Departure Delayed 15+], [Departure Eligible Flights] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: f6eac7b9-6a46-41c2-8592-c3df6e0b0bc3
+
+	measure 'Arrival Delay Rate' =
+			
+			DIVIDE ( [Arrival Delayed 15+], [Arrival Eligible Flights] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 1f5a208d-32ba-4ce9-b8e3-cb97ea679b54
+
+	measure 'Cancellation Rate - Other November Days' =
+			
+			CALCULATE (
+			    [Cancellation Rate],
+			    FILTER (
+			        ALL ( 'dim_date' ),
+			        'dim_date'[calendar_year] = 2025
+			            && 'dim_date'[calendar_month] = 11
+			            && NOT (
+			                'dim_date'[date_key]
+			                    IN { DATE ( 2025, 11, 9 ), DATE ( 2025, 11, 10 ) }
+			            )
+			    )
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: b30f4a0d-186a-4a21-826d-f6d47e79b76f
+
+	measure 'Departure Delay Contribution' =
+			
+			DIVIDE (
+			    [Departure Delayed 15+],
+			    CALCULATE (
+			        [Departure Delayed 15+],
+			        ALLSELECTED ( 'dim_airport' )
+			    )
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 4b22eacf-3f22-48d5-98be-d273babe275a
+
+	measure 'Departure Delay Rate - All Origins' =
+			
+			CALCULATE (
+			    [Departure Delay Rate],
+			    REMOVEFILTERS ( 'dim_airport' )
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 6eccf167-2d01-4531-a745-72721a8b7770
+
+	measure 'Departure Delay Gap pp' =
+			
+			VAR AirportRate = [Departure Delay Rate]
+			VAR BaselineRate = [Departure Delay Rate - All Origins]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( AirportRate )
+			            && NOT ISBLANK ( BaselineRate ),
+			        100 * ( AirportRate - BaselineRate )
+			    )
+		formatString: 0.00
+		lineageTag: 6f83f4c9-e161-4bae-a584-3dc8c10f8098
+
+	measure 'Median Departure Delay - Delayed Flights' =
+			
+			CALCULATE (
+			    MEDIAN ( 'fct_flight'[dep_delay_minutes_signed] ),
+			    'fct_flight'[departure_kpi_eligible] = TRUE (),
+			    'fct_flight'[dep_delay_minutes_signed] >= 15
+			)
+		formatString: 0.0
+		lineageTag: 9eb83654-fadb-43a0-af19-e7da81473a98
+
+	measure 'P90 Departure Delay - Delayed Flights' =
+			
+			CALCULATE (
+			    PERCENTILEX.INC (
+			        'fct_flight',
+			        'fct_flight'[dep_delay_minutes_signed],
+			        0.9
+			    ),
+			    'fct_flight'[departure_kpi_eligible] = TRUE (),
+			    'fct_flight'[dep_delay_minutes_signed] >= 15
+			)
+		formatString: 0.0
+		lineageTag: c4d8d99d-b84f-491c-8288-9f2cd059f115
+
+	measure 'Departure Delayed 60+' =
+			
+			COALESCE (
+			    CALCULATE (
+			        [Departure Eligible Flights],
+			        'fct_flight'[dep_delay_minutes_signed] >= 60
+			    ),
+			    0
+			)
+		formatString: 0
+		lineageTag: c2fd0d84-52d0-46e2-a6e9-03a1ad753448
+
+	measure 'Share 60+ Among Delayed Flights' =
+			
+			DIVIDE (
+			    [Departure Delayed 60+],
+			    [Departure Delayed 15+]
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 3f13cdd3-136a-4b0f-a36c-70efe6a11290
+
+	measure 'Hour Volume Color' =
+			
+			VAR SelectedHour =
+			    SELECTEDVALUE ( fct_flight[Scheduled Departure Hour] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( SelectedHour )
+			            && VALUE ( SelectedHour ) >= 17
+			            && VALUE ( SelectedHour ) <= 22,
+			        "#2962FF",
+			        "#A8C1FA"
+			    )
+		lineageTag: 0b1c02da-2089-41c3-aa4b-100eac6abd2c
+
+	measure 'Cancellation Event Color' =
+			
+			VAR SelectedDate =
+			    SELECTEDVALUE ( fct_flight[flight_date_local] )
+			RETURN
+			    IF (
+			        NOT ISBLANK ( SelectedDate )
+			            && DAY ( SelectedDate ) IN { 9, 10 }
+			            && MONTH ( SelectedDate ) IN { 1, 11 },
+			        "#C62828",
+			        "#F3C5C5"
+			    )
+		lineageTag: 9b64c042-6585-4d87-a611-f1d4f4bc5d82
+
+	/// Added for the approved HTML dashboard; existing measures preserved.
+	measure 'Origins in Selection' = DISTINCTCOUNT(fct_flight[origin_airport_key])
+		formatString: #,0
+		displayFolder: HTML Dashboard
+		lineageTag: b70ea89d-f570-4b47-9e17-2f5183f47f2f
+
+	/// Added for the approved HTML dashboard; existing measures preserved.
+	measure 'Routes in Selection' = DISTINCTCOUNT(fct_flight[route_key])
+		formatString: #,0
+		displayFolder: HTML Dashboard
+		lineageTag: 4079fcf3-3853-450b-bed1-aae7a3e56fb5
+
+	/// Added for the approved HTML dashboard; existing measures preserved.
+	measure 'Route Delay Contribution' = DIVIDE([Departure Delayed 15+], CALCULATE([Departure Delayed 15+], ALLSELECTED(dim_route)))
+		formatString: 0.00%
+		displayFolder: HTML Dashboard
+		lineageTag: 649574f8-b04e-46a2-93ca-798afa253432
+
+	/// Added for the approved HTML dashboard; existing measures preserved.
+	measure 'Selected Disruption Count' = IF(SELECTEDVALUE('Disruption Type'[Type], "Cancellation") = "Diversion", [Diverted Flights], [Cancelled Flights])
+		formatString: #,0
+		displayFolder: HTML Dashboard
+		lineageTag: c3f8d6be-3603-4a5d-9126-b1d4f02a2a05
+
+	/// Added for the approved HTML dashboard; existing measures preserved.
+	measure 'Selected Disruption Rate' = DIVIDE([Selected Disruption Count], [Scheduled Flights])
+		formatString: 0.00%
+		displayFolder: HTML Dashboard
+		lineageTag: 4a21211e-76c3-4e70-ba69-fe370fb4bab5
+
+	/// Added for the approved HTML dashboard; existing measures preserved.
+	measure 'Origin Disruption Contribution' = DIVIDE([Selected Disruption Count], CALCULATE([Selected Disruption Count], ALLSELECTED(dim_airport)))
+		formatString: 0.00%
+		displayFolder: HTML Dashboard
+		lineageTag: 29fd16ac-a60e-49d8-8294-396b6b59cc79
+
+	/// Added for the approved HTML dashboard; existing measures preserved.
+	measure 'Route Disruption Contribution' = DIVIDE([Selected Disruption Count], CALCULATE([Selected Disruption Count], ALLSELECTED(dim_route)))
+		formatString: 0.00%
+		displayFolder: HTML Dashboard
+		lineageTag: 79650841-7ce0-4132-8aec-e3761e8dd58f
+
+	/// Added for the approved HTML dashboard; existing measures preserved.
+	measure 'Flights in Delay Band' =
+			VAR B = SELECTEDVALUE('Delay Bands'[Sort]) RETURN SWITCH(B,
+			0,CALCULATE([Departure Eligible Flights], NOT ISBLANK(fct_flight[dep_delay_minutes_signed]), fct_flight[dep_delay_minutes_signed]<=0),
+			1,CALCULATE([Departure Eligible Flights], fct_flight[dep_delay_minutes_signed]>0, fct_flight[dep_delay_minutes_signed]<15),
+			2,CALCULATE([Departure Eligible Flights], fct_flight[dep_delay_minutes_signed]>=15, fct_flight[dep_delay_minutes_signed]<60),
+			3,[Departure Delayed 60+])
+		formatString: #,0
+		displayFolder: HTML Dashboard
+		lineageTag: 45fc82f7-1695-4f92-9bc9-cd1310476e74
+
+	/// Supports native dashboard rank filtering or conditional colors; does not change existing measures.
+	measure 'HTML Origin Delay Rank' = IF([Departure Delayed 15+]>0,RANKX(ALLSELECTED(dim_airport[airport_code]),[Departure Delayed 15+],,DESC,Dense))
+		formatString: 0
+		displayFolder: HTML Dashboard
+		lineageTag: e861d67e-28b4-492c-aadd-4c48402c66a6
+
+	/// Supports native dashboard rank filtering or conditional colors; does not change existing measures.
+	measure 'HTML Route Delay Rank' = IF([Departure Delayed 15+]>0,RANKX(ALLSELECTED(dim_route[Route Label]),[Departure Delayed 15+],,DESC,Dense))
+		formatString: 0
+		displayFolder: HTML Dashboard
+		lineageTag: 4ae0efbb-505a-467e-acd9-cbe92e84c5f3
+
+	/// Supports native dashboard rank filtering or conditional colors; does not change existing measures.
+	measure 'HTML Origin Disruption Rank' = IF([Selected Disruption Count]>0,RANKX(ALLSELECTED(dim_airport[airport_code]),[Selected Disruption Count],,DESC,Dense))
+		formatString: 0
+		displayFolder: HTML Dashboard
+		lineageTag: b628ac55-846a-4525-afce-4e421cc7d803
+
+	/// Supports native dashboard rank filtering or conditional colors; does not change existing measures.
+	measure 'HTML Route Disruption Rank' = IF([Selected Disruption Count]>0,RANKX(ALLSELECTED(dim_route[Route Label]),[Selected Disruption Count],,DESC,Dense))
+		formatString: 0
+		displayFolder: HTML Dashboard
+		lineageTag: 5fe6c10b-ed05-44d4-8500-fff904713853
+
+	/// Supports native dashboard rank filtering or conditional colors; does not change existing measures.
+	measure 'HTML Gap Color' = VAR G=[Departure Delay Gap pp] RETURN IF(ISBLANK(G), "#F7F9FC",SWITCH(TRUE(), G<=-5,"#9ABCEB",G<0,"#D8E5F8",G=0,"#F7F9FC",G<5,"#F1DCE0","#D995A0"))
+		displayFolder: HTML Dashboard
+		lineageTag: 90c76b65-f0dc-476c-8a2b-34d42541c2f3
+
+	/// Supports native dashboard rank filtering or conditional colors; does not change existing measures.
+	measure 'HTML Disruption Color' = IF(SELECTEDVALUE('Disruption Type'[Type], "Cancellation")="Diversion","#7452B8","#C93645")
+		displayFolder: HTML Dashboard
+		lineageTag: 8d9d4b84-8198-4aab-8792-3e0fa4798f09
+
+	column flight_key
+		dataType: string
+		lineageTag: 2a39dc3f-1ae9-47f8-aed4-36deff0c49eb
+		summarizeBy: none
+		sourceColumn: flight_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_key
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 48a59cf4-fe91-44a5-9fd9-421650b9bbec
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column airline_key
+		dataType: string
+		lineageTag: bbb1ad51-6b95-4190-94c4-c44205fbaf5c
+		summarizeBy: none
+		sourceColumn: airline_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column origin_airport_key
+		dataType: string
+		lineageTag: 22c70263-03bb-46e6-8db7-ccc2de4c17a1
+		summarizeBy: none
+		sourceColumn: origin_airport_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column dest_airport_key
+		dataType: string
+		lineageTag: fa67293a-ba8f-4489-b375-1aeabcf73af2
+		summarizeBy: none
+		sourceColumn: dest_airport_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column route_key
+		dataType: string
+		lineageTag: 83459295-3641-4fac-abc7-3a70ccebc2a1
+		summarizeBy: none
+		sourceColumn: route_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column flight_date_local
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 7cb4eb8d-f606-419d-98f5-cb3b63bd230a
+		summarizeBy: none
+		sourceColumn: flight_date_local
+
+		variation Variation
+			isDefault
+			relationship: a79d9394-5333-49ff-9a9f-a22fa13a77ff
+			defaultHierarchy: LocalDateTable_49979678-2af7-43da-96f4-20bcea49b2c7.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column flight_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 751ec5c0-1912-4e47-b0d5-6718e2fed603
+		summarizeBy: sum
+		sourceColumn: flight_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column flight_month
+		dataType: int64
+		formatString: 0
+		lineageTag: 868bb8c0-4cd7-4941-b2f5-00ceb1e27872
+		summarizeBy: sum
+		sourceColumn: flight_month
+
+		annotation SummarizationSetBy = Automatic
+
+	column flight_day
+		dataType: int64
+		formatString: 0
+		lineageTag: bb8743dc-4642-4838-911b-6e9ffc8aa21c
+		summarizeBy: sum
+		sourceColumn: flight_day
+
+		annotation SummarizationSetBy = Automatic
+
+	column flight_day_of_week
+		dataType: int64
+		formatString: 0
+		lineageTag: 2675ed93-8466-4861-8885-679c0e521d6c
+		summarizeBy: sum
+		sourceColumn: flight_day_of_week
+
+		annotation SummarizationSetBy = Automatic
+
+	column reporting_airline_id
+		dataType: int64
+		formatString: 0
+		lineageTag: ffeb4ae1-2ad8-42b2-ae39-78fee8ecaa10
+		summarizeBy: sum
+		sourceColumn: reporting_airline_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column reporting_airline_code
+		dataType: string
+		lineageTag: c1d062b5-f6a7-46de-8954-59399c702a2d
+		summarizeBy: none
+		sourceColumn: reporting_airline_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column flight_number
+		dataType: string
+		lineageTag: 328c3af2-3ca5-4db3-9a37-90418f5d8ccc
+		summarizeBy: none
+		sourceColumn: flight_number
+
+		annotation SummarizationSetBy = Automatic
+
+	column origin_airport_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 84a62ad5-9f7e-4104-9785-ba7d31d4361d
+		summarizeBy: sum
+		sourceColumn: origin_airport_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column dest_airport_id
+		dataType: int64
+		formatString: 0
+		lineageTag: b99237d4-f593-48d5-8e89-4fa2d17225cf
+		summarizeBy: sum
+		sourceColumn: dest_airport_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column origin_code
+		dataType: string
+		lineageTag: 0808cec9-33fe-4d24-a75b-0b6eaf302b54
+		summarizeBy: none
+		sourceColumn: origin_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column dest_code
+		dataType: string
+		lineageTag: b91c808d-0069-4c50-a97d-b2ed00dd0ca7
+		summarizeBy: none
+		sourceColumn: dest_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column crs_dep_hhmm
+		dataType: int64
+		formatString: 0
+		lineageTag: 0a7fefa1-18cd-428a-9ed4-f18484571cbd
+		summarizeBy: sum
+		sourceColumn: crs_dep_hhmm
+
+		annotation SummarizationSetBy = Automatic
+
+	column crs_arr_hhmm
+		dataType: int64
+		formatString: 0
+		lineageTag: bbb8a320-6cd9-431b-a2e8-5b94f58a17dd
+		summarizeBy: sum
+		sourceColumn: crs_arr_hhmm
+
+		annotation SummarizationSetBy = Automatic
+
+	column dep_hhmm
+		dataType: int64
+		formatString: 0
+		lineageTag: 10bcd226-7212-44af-be89-c15e131bf3bf
+		summarizeBy: sum
+		sourceColumn: dep_hhmm
+
+		annotation SummarizationSetBy = Automatic
+
+	column arr_hhmm
+		dataType: int64
+		formatString: 0
+		lineageTag: fc9a298c-9ae9-47e6-87ae-e2d3724e8bcb
+		summarizeBy: sum
+		sourceColumn: arr_hhmm
+
+		annotation SummarizationSetBy = Automatic
+
+	column dep_delay_minutes_signed
+		dataType: double
+		lineageTag: a0913947-c66b-46d2-83e6-09049069cc19
+		summarizeBy: sum
+		sourceColumn: dep_delay_minutes_signed
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column arr_delay_minutes_signed
+		dataType: double
+		lineageTag: f5d6a98c-0fcc-4f3a-8966-0357b9ef60b9
+		summarizeBy: sum
+		sourceColumn: arr_delay_minutes_signed
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column is_cancelled
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 1e8ecdc2-b63b-465d-ac4a-273bf1c02d9d
+		summarizeBy: none
+		sourceColumn: is_cancelled
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_diverted
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 3c301f47-a51d-4272-962c-6764b1729fa8
+		summarizeBy: none
+		sourceColumn: is_diverted
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_dep_delay_15
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: f739aed5-c156-4232-a09d-9ceb51ce0244
+		summarizeBy: none
+		sourceColumn: is_dep_delay_15
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_arr_delay_15
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 1dbc1b8d-595e-45b9-86af-60d0f28c2202
+		summarizeBy: none
+		sourceColumn: is_arr_delay_15
+
+		annotation SummarizationSetBy = Automatic
+
+	column crs_dep_minutes_local
+		dataType: double
+		lineageTag: 3c920ea5-eed2-4c0d-85e3-33bef2de5419
+		summarizeBy: sum
+		sourceColumn: crs_dep_minutes_local
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column crs_arr_minutes_local
+		dataType: double
+		lineageTag: 043233b4-6075-4289-afeb-73980b21babf
+		summarizeBy: sum
+		sourceColumn: crs_arr_minutes_local
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column departure_kpi_eligible
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 123ad12c-631c-4397-bc6d-279522b7b623
+		summarizeBy: none
+		sourceColumn: departure_kpi_eligible
+
+		annotation SummarizationSetBy = Automatic
+
+	column arrival_kpi_eligible
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 9d14fec0-6bd3-4a00-9828-ca02cf33f840
+		summarizeBy: none
+		sourceColumn: arrival_kpi_eligible
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Scheduled Departure Hour' =
+			
+			VAR ScheduledTime = 'fct_flight'[crs_dep_hhmm]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( ScheduledTime )
+			            && ScheduledTime >= 0
+			            && ScheduledTime <= 2359
+			            && MOD ( ScheduledTime, 100 ) < 60,
+			        INT ( ScheduledTime / 100 ),
+			        BLANK ()
+			    )
+		formatString: 0
+		lineageTag: 17bdb7d8-bf79-4c3e-8a9a-053c8b88cd06
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fct_flight = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents("D:\Interview-Practive\Flight\data\powerbi\2025\fct_flight.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

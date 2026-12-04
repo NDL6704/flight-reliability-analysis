@@ -1,0 +1,18 @@
+table 'Delay Bands'
+	lineageTag: 819b1e75-cf6f-42f4-a381-f06d16c950d3
+
+	column Band
+		lineageTag: 5e7084bc-1461-4ba3-937f-af77ba023a1e
+		isNameInferred
+		sourceColumn: [Band]
+		sortByColumn: Sort
+
+	column Sort
+		lineageTag: a895609d-8a6b-4396-b34f-093604ee63a0
+		isNameInferred
+		sourceColumn: [Sort]
+
+	partition 'Delay Bands' = calculated
+		mode: import
+		source = DATATABLE("Band", STRING, "Sort", INTEGER, {{"≤0 min",0},{"1–14 min",1},{"15–59 min",2},{"60+ min",3}})
+

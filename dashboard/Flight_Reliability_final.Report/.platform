@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Flight_Reliability_final"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ac527aad-eb7f-4681-94a6-2f42376b53c7"
+  }
+}

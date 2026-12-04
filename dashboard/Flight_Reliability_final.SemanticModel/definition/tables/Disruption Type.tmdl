@@ -1,0 +1,12 @@
+table 'Disruption Type'
+	lineageTag: 0e1c3f95-54c0-4aaf-a18a-2ba28447c246
+
+	column Type
+		lineageTag: e8b82c93-fcda-4e4f-9517-acdd74713287
+		isNameInferred
+		sourceColumn: [Type]
+
+	partition 'Disruption Type' = calculated
+		mode: import
+		source = DATATABLE("Type", STRING, {{"Cancellation"},{"Diversion"}})
+

@@ -1,0 +1,99 @@
+table dim_airport
+	lineageTag: 2b301ecd-f7d4-44c6-a4bf-c9c4151e2414
+
+	column airport_key
+		dataType: string
+		lineageTag: b2b944db-5240-458b-98dd-9e0a7295780e
+		summarizeBy: none
+		sourceColumn: airport_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column airport_id
+		dataType: int64
+		formatString: 0
+		lineageTag: cd9efead-638c-4714-aa97-e03910d0c513
+		summarizeBy: sum
+		sourceColumn: airport_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column airport_code
+		dataType: string
+		lineageTag: 9981d21e-7c9e-420f-9670-26da105fe9be
+		summarizeBy: none
+		sourceColumn: airport_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column observed_flight_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 462221df-3f8b-404f-8183-88592ae015c0
+		summarizeBy: sum
+		sourceColumn: observed_flight_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column origin_rows
+		dataType: double
+		lineageTag: 8dba9489-ea31-4730-88f6-64062d4c106f
+		summarizeBy: sum
+		sourceColumn: origin_rows
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column destination_rows
+		dataType: double
+		lineageTag: 9893407d-61ca-4e8f-a289-19bbcdeda107
+		summarizeBy: sum
+		sourceColumn: destination_rows
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column first_observed_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8040b76a-d22a-475d-a045-dfec2e71e0dd
+		summarizeBy: none
+		sourceColumn: first_observed_date
+
+		variation Variation
+			isDefault
+			relationship: e5b057cc-e915-4804-ba30-6ae76bbb2691
+			defaultHierarchy: LocalDateTable_544a8398-3937-464b-b4a8-966311ed981d.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column last_observed_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 96625349-b98e-4c43-b463-945f27bb49c4
+		summarizeBy: none
+		sourceColumn: last_observed_date
+
+		variation Variation
+			isDefault
+			relationship: 29fb4e7d-28e9-4bec-862a-12dd11e9a937
+			defaultHierarchy: LocalDateTable_ba442c70-6716-43ff-b65f-3d10f5aca1d2.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition dim_airport = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents("D:\Interview-Practive\Flight\data\powerbi\2025\dim_airport.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null])
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

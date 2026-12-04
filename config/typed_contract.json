@@ -1,0 +1,48 @@
+{
+  "version": "typed_contract_v1",
+  "month": "2025-01",
+  "candidate_key": [
+    "FlightDate",
+    "DOT_ID_Reporting_Airline",
+    "Flight_Number_Reporting_Airline",
+    "OriginAirportID",
+    "CRSDepTime",
+    "DestAirportID",
+    "CRSArrTime"
+  ],
+  "required_source_columns": [
+    "FlightDate",
+    "DOT_ID_Reporting_Airline",
+    "Reporting_Airline",
+    "Flight_Number_Reporting_Airline",
+    "OriginAirportID",
+    "DestAirportID",
+    "Origin",
+    "Dest",
+    "CRSDepTime",
+    "CRSArrTime",
+    "Cancelled",
+    "Diverted",
+    "DepDelay",
+    "ArrDelay",
+    "DepDel15",
+    "ArrDel15",
+    "Flights"
+  ],
+  "quality_thresholds": {
+    "full_row_duplicate_excess_rows_max": 0,
+    "candidate_key_conflicting_groups_max": 0,
+    "candidate_key_blank_rows_max": 5,
+    "invalid_status_rows_max": 0,
+    "scheduled_time_invalid_rows_max": 0,
+    "invalid_flight_date_rows_max": 0
+  },
+  "policy": {
+    "raw_is_immutable": true,
+    "empty_to_null_only_in_typed_layer": true,
+    "never_zero_fill_missing_time_or_delay": true,
+    "do_not_infer_utc": true,
+    "candidate_key_scope": "Flight leg candidate key: date, carrier, flight number, origin, scheduled departure, destination, scheduled arrival. Revalidate on the 2025 cohort.",
+    "candidate_key_blank_tolerance": "Legacy technical ceiling only; inventory all missing candidate keys in 2025 before accepting the threshold. Never silently drop records."
+  }
+}

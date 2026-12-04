@@ -1,0 +1,4 @@
+# P1-P2 runtime only. Exact installed versions are frozen in requirements.txt.
+duckdb>=1.4,<2
+pyarrow>=20,<25
+psutil>=7,<9
