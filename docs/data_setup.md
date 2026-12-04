@@ -14,16 +14,7 @@ dim_airport.parquet
 dim_route.parquet
 ```
 
-Use all twelve months of the [2025 BTS Reporting Carrier On-Time Performance dataset](https://www.transtats.bts.gov/ONTIME/). The source schema is in `docs/schema/bts_bronze_v1.json`; staging, fact and dimension definitions are under `dbt/flight_dw/models/staging/`. `config/pipeline.toml` defines the preparation scope and paths. Review the utilities' arguments/dependencies before a full rebuild.
-
-If a prepared warehouse already exists at `data/warehouse/flight_dw.duckdb`, export its tables using:
-
-```powershell
-python -m pip install -r requirements.txt
-python scripts/export_powerbi_2025.py
-```
-
-This command requires an existing prepared warehouse. It does not download BTS data or build the warehouse from scratch.
+The underlying source is the [2025 BTS Reporting Carrier On-Time Performance dataset](https://www.transtats.bts.gov/ONTIME/), covering all twelve months. This Power BI portfolio repository does not distribute the prepared Parquet files or the data-preparation pipeline. Downloading the raw BTS files alone is not sufficient to refresh the model: the five prepared tables must match the columns and types defined in the committed semantic model.
 
 ## Update source paths
 

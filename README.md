@@ -2,7 +2,7 @@
 
 A **Power BI** project exploring flight delays, cancellations and diversions in the 2025 BTS Reporting Carrier On-Time Performance dataset.
 
-The main analytical work is implemented directly in Power BI through a semantic model, DAX measures and interactive visuals. Python, DuckDB and dbt files support data preparation and quality checks. A separate Python notebook or SQL analysis is not required to read the report.
+The analysis is implemented directly in Power BI through a semantic model, DAX measures and interactive visuals. This repository contains the report source and metric documentation.
 
 ## Report pages
 
@@ -42,11 +42,8 @@ See [metric definitions](docs/metrics.md). These are descriptive comparisons; th
 | `dashboard/Flight_Reliability_final.Report/` | Report pages, native visuals and bookmarks |
 | `dashboard/Flight_Reliability_final.SemanticModel/` | Tables, relationships, Power Query and DAX definitions |
 | `docs/metrics.md`, `docs/data_setup.md` | Definitions, limitations and data setup |
-| `docs/schema/`, `config/` | Source-field contract and preparation configuration |
-| `src/`, `scripts/`, `dbt/flight_dw/`, `tests/` | Data-preparation and quality-check code |
-| `requirements.in`, `requirements.txt` | Preparation environment dependencies |
 
-Raw data, generated datasets, warehouse files, Power BI caches, PBIX backups, personal notes and historical exploratory outputs are retained locally and ignored by Git. Historical drafts are not presented as the public report's analysis workflow.
+Data-preparation code, data files, Power BI caches, PBIX backups and personal notes are kept locally and excluded from this repository.
 
 ## Single-file distribution
 

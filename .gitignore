@@ -23,14 +23,21 @@ __pycache__/
 /docs/*
 !/docs/metrics.md
 !/docs/data_setup.md
-!/docs/schema/
+
+# Supporting preparation code stays local; this repository presents Power BI.
+/src/
+/scripts/
+/dbt/
+/tests/
+/config/
+/requirements.in
+/requirements.txt
 
 # Complete Power BI source project; preview HTML stays local
 /dashboard/*
 !/dashboard/Flight_Reliability_final.pbip
 !/dashboard/Flight_Reliability_final.Report/
 !/dashboard/Flight_Reliability_final.SemanticModel/
-!/dashboard/screenshots/
 **/.pbi/
 *.pbix
 *.pbit
